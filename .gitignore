@@ -1,0 +1,12 @@
+# Bundled offline components (shipped in the build kit on the Releases page)
+tools/
+wheels/
+browser/
+# Build output
+build/
+releases/
+BUILD_HISTORY.txt
+app/_version.py
+__pycache__/
+*.pyc
+.pytest_cache/

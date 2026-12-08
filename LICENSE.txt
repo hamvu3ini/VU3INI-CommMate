@@ -1,0 +1,11 @@
+VU3INI CommMate
+Copyright (c) 2026 Sasanka Boruah (VU3INI), Guwahati, Assam, India. All rights reserved.
+
+The source code is published so that it can be read and reviewed. It is not released under an
+open-source licence. Use of the program is governed by the End-User Licence Agreement and Terms
+of Use in app/assets/terms.txt, which allow personal, non-commercial use of one copy on one
+computer. Copying, modifying, redistributing or selling the program or its source, in whole or
+in part, needs the written permission of the author: hamvu3ini@gmail.com
+
+Third-party components bundled in the release (Python, Qt/PySide6, Playwright, Chromium,
+Inno Setup and the other libraries listed in app/credits.py) remain under their own licences.

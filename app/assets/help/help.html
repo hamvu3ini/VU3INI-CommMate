@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VU3INI CommMate - User Guide</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt; color: #111b21;
+         line-height: 1.5; max-width: 920px; margin: 0 auto; padding: 8px 18px; }
+  h1 { color: #075e54; font-size: 20pt; margin-bottom: 2px; }
+  h2 { color: #008069; font-size: 14pt; border-bottom: 2px solid #d9fdd3;
+       padding-bottom: 3px; margin-top: 26px; }
+  h3 { color: #111b21; font-size: 11.5pt; margin-top: 16px; }
+  .sub { color: #54656f; }
+  .note { background: #fff8e1; border-left: 4px solid #ffb02e; padding: 8px 12px; margin: 10px 0; }
+  .tip  { background: #e7f8f3; border-left: 4px solid #00a884; padding: 8px 12px; margin: 10px 0; }
+  .warn { background: #fde4e6; border-left: 4px solid #d42a3c; padding: 8px 12px; margin: 10px 0; }
+  table { border-collapse: collapse; margin: 8px 0; }
+  th { background: #008069; color: #ffffff; padding: 5px 10px; text-align: left; }
+  td { border: 1px solid #d1d7db; padding: 5px 10px; vertical-align: top; }
+  code, kbd { font-family: Consolas, monospace; background: #eef1f4; padding: 1px 4px; }
+  img { border: 1px solid #d1d7db; }
+  .shot { margin: 8px 0 14px 0; }
+  .cap { color: #54656f; font-size: 9pt; }
+</style>
+</head>
+<body>
+<a name="top"></a><a id="top"></a>
+<h1>VU3INI CommMate</h1>
+<p class="sub">User guide · Developed by Sasanka Boruah (VU3INI) · hamvu3ini@gmail.com</p>
+
+<div class="warn"><b>Personal use only.</b> Send messages and emails only to people who know
+you and have agreed to hear from you. CommMate is not for advertising, marketing, spam or
+bulk messaging. You alone are responsible for each recipient's consent and for following the
+rules of WhatsApp, your email provider and the law. WhatsApp and email providers can restrict
+accounts that send unwanted messages. See <a href="#terms">Terms of Use</a>.</div>
+
+<p>CommMate sends a personal message to each person on a list, one after another, through
+your own WhatsApp (via WhatsApp Web) or your own email account (via your mail server). Every
+message can include the person's name and other details from your spreadsheet.</p>
+
+<p><b>Finding things in this guide:</b> type a word in the search box at the top and press
+<kbd>Enter</kbd>. Every match is highlighted; <kbd>Enter</kbd> or <b>Next</b> moves to the next
+one. The list on the left jumps straight to a chapter. Pressing <kbd>F1</kbd> anywhere in
+CommMate opens this guide at the part that matches the tab you are on.</p>
+
+<!-- ============================================================== -->
+<a name="install"></a><a id="install"></a>
+<h2>1. Installing CommMate</h2>
+<p><b>You need:</b> Windows 10 or 11 (64-bit) or macOS 14 or later, about 1 GB of free disk space, an internet
+connection while sending, a phone with WhatsApp (for WhatsApp sending) and/or an email
+account (for email sending). Nothing else has to be installed: Python, the browser and all
+libraries are inside the installer.</p>
+<h3>Setup wizard</h3>
+<ol>
+<li>Double-click <code>VU3INI_CommMate_Setup_v1.x.x.exe</code>.</li>
+<li>The wizard shows the round CommMate logo. Read the licence agreement, choose <b>I accept the
+agreement</b> and click <b>Next</b>.</li>
+<li>Keep the suggested folder and click <b>Next</b>. Leave <b>Create a desktop shortcut</b>
+ticked if you want one.</li>
+<li>Click <b>Install</b>. A progress bar shows each file being copied.</li>
+<li>Click <b>Finish</b>. CommMate starts. Later, open it from the Start menu or the desktop.</li>
+</ol>
+<p>The installer works offline and needs no administrator rights. If Windows SmartScreen says
+"Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>.</p>
+
+<a name="mac"></a><a id="mac"></a>
+<h3>Installing on a Mac</h3>
+<p>Use <code>VU3INI_CommMate_v1.x.x_macOS_arm64.dmg</code> for Apple Silicon Macs (M1, M2, M3,
+M4) or <code>..._macOS_x86_64.dmg</code> for older Intel Macs. macOS 14 Sonoma or later is
+needed (2018 or newer Macs mostly qualify). <b>Apple menu &gt; About This Mac</b> shows which chip you have.</p>
+<ol>
+<li>Double-click the <code>.dmg</code>. A window opens with the CommMate icon and an Applications
+folder. Drag CommMate onto Applications, then eject the disk image.</li>
+<li>This version is not signed by Apple, so the first start needs one extra step. Open
+CommMate from Applications. macOS says it cannot verify the developer; click <b>Done</b>
+(or <b>OK</b>).</li>
+<li>Open <b>System Settings &gt; Privacy &amp; Security</b>, scroll down to the message about
+"VU3INI CommMate" and click <b>Open Anyway</b>. Confirm with your Mac password or Touch ID, then
+click <b>Open</b>.</li>
+<li>From then on CommMate opens normally from Applications, Launchpad or Spotlight.</li>
+</ol>
+<p>On a Mac the keyboard shortcuts use <kbd>Cmd</kbd> instead of <kbd>Ctrl</kbd>, Preferences is
+under the <b>CommMate</b> menu (<kbd>Cmd+,</kbd>), and the emoji panel opens with
+<kbd>Ctrl+Cmd+Space</kbd>. To uninstall, quit CommMate and drag it from Applications to the
+Bin. Your data stays in <code>~/Library/Application Support/VU3INI-CommMate</code> until you
+delete that folder too.</p>
+<h3>Portable copy (no installation)</h3>
+<p>Extract <code>VU3INI_CommMate_Portable_v1.x.x.zip</code> to any folder or USB drive and
+double-click <code>VU3INI-CommMate.exe</code>. The portable copy keeps all its data in a
+<code>data</code> folder next to the program.</p>
+<h3>Upgrading and uninstalling</h3>
+<p>Install a newer version over the old one. Your password, WhatsApp link, email account,
+preferences and reports are kept. To remove CommMate use <b>Windows Settings &gt; Apps &gt;
+VU3INI CommMate &gt; Uninstall</b>, or <b>Start menu &gt; VU3INI CommMate &gt; Uninstall</b>.
+You are asked whether to delete your data as well.</p>
+<p>If you used the older <i>WhatsApp Multi-Sender Utility</i>, CommMate imports its master
+password, preferences and WhatsApp link the first time it starts, so you don't have to scan
+again.</p>
+
+<!-- ============================================================== -->
+<a name="firststart"></a><a id="firststart"></a>
+<h2>2. Starting CommMate</h2>
+<h3>2.1 Thank-you screen</h3>
+<div class="shot"><img src="img/credits.png" width="480" height="350"><br>
+<span class="cap">The thank-you screen lists the creators of every component.</span></div>
+<p>The first screen thanks the people and organisations whose libraries and tools CommMate is
+built on. Scroll through it if you like, then click <b>OK</b>. It only closes with OK. You can
+switch it off in <b>Preferences &gt; Behaviour</b>, and open it any time from <b>Help &gt;
+Thanks and credits</b>.</p>
+<h3>2.2 Terms of Use</h3>
+<div class="shot"><img src="img/terms.png" width="384" height="293"><br>
+<span class="cap">The 4 x 3 inch Terms of Use screen.</span></div>
+<ol>
+<li><b>First time</b> (or when the terms change): scroll the terms to the very end, tick
+<b>I have read and agree to these Terms</b>, then click <b>I Agree</b>.</li>
+<li><b>Every later start:</b> click <b>OK</b>. This confirms that you still agree.</li>
+<li><b>Decline</b> closes CommMate.</li>
+</ol>
+<p>Each acceptance is recorded on your PC with the date and time. Read the terms again any time
+from <b>Help &gt; Terms of Use</b>.</p>
+<h3>2.3 Master password</h3>
+<div class="shot"><img src="img/login.png" width="300" height="334"><br>
+<span class="cap">Creating the master password.</span></div>
+<p>The first time, choose a master password of at least 8 characters with a letter and a
+number, type it twice and click <b>Create password &amp; continue</b>. After that CommMate asks
+for it at every start. It protects your linked WhatsApp, your email sign-in and your lists.
+After five wrong tries CommMate makes you wait, longer after each further mistake.</p>
+
+<!-- ============================================================== -->
+<a name="window"></a><a id="window"></a>
+<h2>3. The main window and the (i) icons</h2>
+<p>At the top are the <b>menus</b> (File, Tools, Help), the logo and title, and four buttons:
+<b>Theme</b>, <b>Preferences</b>, <b>Help</b> and <b>Lock</b>. Below them are five tabs used left
+to right: <b>Connection</b>, <b>Recipients</b>, <b>WhatsApp message</b>, <b>Email</b> and
+<b>Dispatch</b>. The bar at the bottom shows the WhatsApp state, the email account and the
+counts of the current run. The right side shows the version and the developer.</p>
+<div class="tip">Almost every button, box and list has a small <b>(i)</b> next to it. Rest
+the mouse on the (i) and a short explanation appears. Menu items show their explanation when
+you hover over them. You can hide the (i) icons in <b>Preferences &gt; Appearance</b>.</div>
+
+<!-- ============================================================== -->
+<a name="connect"></a><a id="connect"></a>
+<h2>4. Linking WhatsApp</h2>
+<div class="shot"><img src="img/connect.png" width="700" height="459"><br>
+<span class="cap">Connection tab after linking.</span></div>
+<ol>
+<li>Open the <b>Connection</b> tab and click <b>Initialize / Pair WhatsApp</b>. After a few
+seconds a QR code appears on the right.</li>
+<li>On your phone open WhatsApp. On Android tap the menu (three dots) &gt; <b>Linked
+devices</b> &gt; <b>Link a device</b>. On iPhone tap <b>Settings</b> &gt; <b>Linked devices</b>
+&gt; <b>Link a device</b>.</li>
+<li>Point the phone's camera at the QR code.</li>
+<li>Wait until the status reads <b>Connected as +91...</b>.</li>
+</ol>
+<p>The link is remembered. Next time CommMate reconnects on its own. You only scan again after
+unlinking here or removing the PC from <b>Linked devices</b> on your phone. The QR code changes
+every few seconds; that is normal.</p>
+<table>
+<tr><th>Status</th><th>Meaning</th></tr>
+<tr><td>Disconnected</td><td>Not started.</td></tr>
+<tr><td>Starting / Loading</td><td>Opening WhatsApp Web in the built-in browser.</td></tr>
+<tr><td>Awaiting Scan</td><td>Scan the QR code now.</td></tr>
+<tr><td>Connected as +...</td><td>Ready to send.</td></tr>
+<tr><td>Error</td><td>Read the message and see <a href="#trouble">Troubleshooting</a>.</td></tr>
+</table>
+
+<!-- ============================================================== -->
+<a name="recipients"></a><a id="recipients"></a>
+<h2>5. Recipients</h2>
+<div class="shot"><img src="img/recipients.png" width="700" height="459"><br>
+<span class="cap">Recipients tab: one list for WhatsApp and email.</span></div>
+<p>One list serves both channels. A person can have a phone number, an email address or both.
+WhatsApp sending uses the people with a valid number; email sending uses the people with a
+valid address.</p>
+<h3>5.1 Import from Excel or CSV</h3>
+<ol>
+<li>Make a sheet whose first row holds the column titles, for example:
+<table>
+<tr><th>Phone</th><th>Email</th><th>Name</th><th>Var1</th><th>Var2</th><th>Var3</th><th>Attachment</th></tr>
+<tr><td>+919876543210</td><td>asha@example.com</td><td>Asha</td><td>Room 12</td><td>Monday</td><td>10:30 AM</td><td></td></tr>
+<tr><td>9876501234</td><td>rahul@example.org</td><td>Rahul</td><td>Room 14</td><td>Tuesday</td><td>2:00 PM</td><td>rahul_letter.pdf</td></tr>
+</table>
+Only one of <b>Phone</b> or <b>Email</b> is required. Accepted titles include <i>Mobile,
+Number, WhatsApp</i> for phone and <i>E-mail, Email Address, Mail</i> for email. <i>Ver1</i> and
+<i>Ver2</i> are read as Var1 and Var2. <b>CC</b> and <b>BCC</b> columns add copy addresses for
+email (several separated by ; or ,).</li>
+<li><b>Every other column becomes a merge tag.</b> A column titled <i>Var3</i> becomes
+<code>{Var3}</code>; <i>Room No</i> becomes <code>{Room_No}</code>; <i>Due date</i> becomes
+<code>{Due_date}</code>.</li>
+<li>Save as <code>.xlsx</code> or <code>.csv</code>, then click <b>Import CSV / Excel...</b>
+(or <kbd>Ctrl+O</kbd>). If you already have people in the list, choose <b>Add</b> or
+<b>Replace</b>.</li>
+</ol>
+<p><b>Save sample template...</b> writes a ready-made CSV with these columns.</p>
+<div class="tip">In Excel, format the Phone column as <b>Text</b> so long numbers are not turned
+into "9.19877E+11". CommMate repairs this in most cases anyway.</div>
+<h3>5.2 Add or paste by hand</h3>
+<p>Type a phone number and/or an email address with an optional name, Var1 and Var2, then
+click <b>+ Add</b> or press <kbd>Enter</kbd>. The line underneath tells you straight away whether
+the number and address are valid. <b>Default country</b> is used for numbers typed without
+<code>+</code>. <b>Paste...</b> takes one person per line in the form
+<code>phone or email, name, var1, var2</code>.</p>
+<h3>5.3 Check and tidy</h3>
+<p>The <b>WhatsApp</b> and <b>Email check</b> columns say <i>Valid</i> or give the reason.
+Rows with neither a valid number nor a valid address are shaded red. Double-click a cell to
+correct it. <b>Remove selected</b>, <b>Remove invalid</b> and <b>Clear all</b> tidy the list.
+People listed twice are only sent to once (this can be changed in Preferences).</p>
+
+<!-- ============================================================== -->
+<a name="tags"></a><a id="tags"></a>
+<h2>6. Merge tags</h2>
+<table>
+<tr><th>Tag</th><th>Replaced with</th></tr>
+<tr><td><code>{Name}</code></td><td>the person's name</td></tr>
+<tr><td><code>{Var1}</code>, <code>{Var2}</code></td><td>Var1 and Var2 values</td></tr>
+<tr><td><code>{Phone}</code>, <code>{Email}</code></td><td>the person's number or address</td></tr>
+<tr><td><code>{Var3}</code>, <code>{Room_No}</code>, ...</td><td>any other column of your sheet</td></tr>
+<tr><td><code>{Name|friend}</code></td><td>the name, or the word after <code>|</code> when the name is empty</td></tr>
+</table>
+<p>Tags are not case-sensitive. A misspelt tag such as <code>{Nmae}</code> is shown as a
+warning and CommMate will not start until it is fixed.</p>
+
+<!-- ============================================================== -->
+<a name="compose"></a><a id="compose"></a>
+<h2>7. Writing the WhatsApp message</h2>
+<div class="shot"><img src="img/compose.png" width="700" height="459"><br>
+<span class="cap">WhatsApp message tab with live preview.</span></div>
+<ul>
+<li>Type the message in the large box. Line breaks are kept exactly.</li>
+<li>Click a tag button to insert <code>{Name}</code>, <code>{Var1}</code> and so on.</li>
+<li>Emoji: the <b>Emoji</b> button, or <kbd>Windows</kbd> + <kbd>.</kbd> for the full panel.</li>
+<li>WhatsApp formatting works: <code>*bold*</code>, <code>_italic_</code>, <code>~strike~</code>.</li>
+<li>Assamese, Bengali, Hindi and all other scripts work. Choose a font such as Nirmala UI in
+Preferences &gt; Appearance for the clearest display.</li>
+<li><b>Attachment:</b> <b>Choose file...</b> adds one photo (.jpg .jpeg .png), video (.mp4) or
+document (.pdf .docx .xlsx .zip) for everyone. The message becomes its caption.</li>
+<li>The <b>Live preview</b> shows the exact message for the person chosen above it.</li>
+</ul>
+
+<!-- ============================================================== -->
+<a name="email"></a><a id="email"></a>
+<h2>8. Email</h2>
+<div class="shot"><img src="img/email.png" width="700" height="459"><br>
+<span class="cap">Email tab: sender, subject, formatted body, attachments and preview.</span></div>
+<p>CommMate sends email itself. It does not use Outlook, a browser or any other program. It
+connects to your email provider's outgoing (SMTP) server with your own account, and every person
+gets an individual email with only their own address in the To line, one after another.</p>
+
+<a name="emailsetup"></a><a id="emailsetup"></a>
+<h3>8.1 Setting up the outgoing server</h3>
+<div class="shot"><img src="img/account.png" width="560" height="822"><br>
+<span class="cap">Email account and outgoing server window.</span></div>
+<ol>
+<li>On the Email tab click <b>Configure outgoing server...</b> (also <b>Tools &gt; Email
+account</b>).</li>
+<li>Enter your <b>email address</b> and the <b>display name</b> people should see. A
+<b>Reply-To</b> address is optional.</li>
+<li>Choose <b>Automatic</b> or <b>Manual</b>:
+<ul>
+<li><b>Automatic:</b> click <b>Detect settings</b>. CommMate knows Gmail, Google Workspace,
+Outlook.com, Hotmail, Microsoft 365, Yahoo, Zoho, iCloud, AOL, GMX, Yandex, Fastmail and Proton
+Mail Bridge. For other domains (for example a university address) it checks the domain's mail
+records and Mozilla's online database if <b>Allow online look-up</b> is ticked.</li>
+<li><b>Manual:</b> type the <b>server</b>, <b>port</b> and <b>security</b> given by your
+provider or IT department. Usual pairs are port 465 with SSL/TLS, or port 587 with STARTTLS.</li>
+</ul></li>
+<li>Choose the <b>sign-in method</b> and enter the user name (usually your email address) and
+password. See the provider notes below.</li>
+<li>Click <b>Test connection</b>. It signs in without sending anything. When it says
+<b>Success</b>, click <b>Save</b>.</li>
+</ol>
+<p>Saved passwords are never stored as plain text. On Windows they are encrypted with Windows' own data protection for your user account; on a Mac they go into your login Keychain. Untick <b>Remember password</b> if you prefer to be asked at every start.</p>
+
+<a name="apppw"></a><a id="apppw"></a>
+<h3>8.2 Provider notes and app passwords</h3>
+<table>
+<tr><th>Provider</th><th>What to enter</th></tr>
+<tr><td>Gmail / Google Workspace</td><td>An <b>App Password</b>, not your normal password. Turn on
+2-Step Verification at myaccount.google.com &gt; Security, then open <b>App passwords</b>, create
+one named CommMate and paste the 16-letter code. Personal Gmail allows about 500 emails a day.</td></tr>
+<tr><td>Yahoo, AOL</td><td>An app password from Account Security.</td></tr>
+<tr><td>iCloud</td><td>An app-specific password from appleid.apple.com.</td></tr>
+<tr><td>Zoho</td><td>Your password, or an application-specific password if two-factor sign-in is on.
+Zoho India accounts use smtp.zoho.in.</td></tr>
+<tr><td>Outlook.com, Hotmail, Live</td><td><b>Sign in with Microsoft</b>. Microsoft no longer accepts
+passwords from mail programs for these accounts. See 8.3.</td></tr>
+<tr><td>Microsoft 365 (work/school)</td><td><b>Sign in with Microsoft</b>. Your administrator must
+allow "Authenticated SMTP" for your mailbox. Microsoft is switching password sign-in off for
+Microsoft 365 from the end of 2026.</td></tr>
+<tr><td>University or company server</td><td>Ask IT for the SMTP server, port and security. An internal
+relay that needs no sign-in can use Security <b>None</b> with sign-in <b>No sign-in</b>; CommMate
+refuses to send a password over an unencrypted connection.</td></tr>
+<tr><td>Proton Mail</td><td>Run Proton Mail Bridge on the PC and use the server, port and password it
+shows.</td></tr>
+</table>
+
+<a name="microsoft"></a><a id="microsoft"></a>
+<h3>8.3 Microsoft accounts (Outlook.com, Hotmail, Microsoft 365)</h3>
+<p>Microsoft only allows mail programs in through its own sign-in page. CommMate uses Microsoft's
+"device code" sign-in, so it never sees your Microsoft password. You need a free
+<b>Application (client) ID</b> once:</p>
+<ol>
+<li>Open <code>https://entra.microsoft.com</code> and sign in with any Microsoft account.</li>
+<li>Go to <b>Applications &gt; App registrations &gt; New registration</b>. Name it
+<i>CommMate</i>. Under supported account types choose <i>Accounts in any organizational directory
+and personal Microsoft accounts</i>. Leave the redirect URI empty and click <b>Register</b>.</li>
+<li>Copy the <b>Application (client) ID</b> shown on the overview page.</li>
+<li>Open <b>Authentication</b>, set <b>Allow public client flows</b> to <b>Yes</b> and save.</li>
+<li>Open <b>API permissions &gt; Add a permission &gt; Microsoft Graph &gt; Delegated</b> and add
+<i>SMTP.Send</i>, <i>IMAP.AccessAsUser.All</i> and <i>offline_access</i>.</li>
+<li>In CommMate's email window choose <b>Sign in with Microsoft</b>, paste the client ID, pick the
+account type and click <b>Sign in with Microsoft...</b>. Your browser opens Microsoft's page; type
+the code CommMate shows and approve.</li>
+</ol>
+<p>CommMate keeps the sign-in (encrypted) and renews it by itself. <b>Preferences &gt; Security
+&amp; privacy &gt; Forget saved email password and Microsoft sign-in</b> removes it.</p>
+
+<a name="sentcopy"></a><a id="sentcopy"></a>
+<h3>8.4 Copies in your Sent folder (IMAP)</h3>
+<p>Gmail, Outlook and Yahoo put mail sent through their servers into your Sent folder by
+themselves. For other providers tick <b>Save a copy of every sent email in my Sent folder</b> and
+fill in the IMAP server (Automatic setup fills it in). CommMate finds the Sent folder by itself;
+type its name only if it guesses wrong.</p>
+
+<a name="writemail"></a><a id="writemail"></a>
+<h3>8.5 Writing the email</h3>
+<ul>
+<li><b>Subject:</b> tags work here too, e.g. <code>Meeting on {Var2}, {Name}</code>.</li>
+<li><b>Format:</b> <i>Formatted (HTML)</i> allows bold, italics, underline, bulleted lists and
+links using the toolbar. <i>Plain text</i> is simplest.</li>
+<li><b>Insert tag</b> lists every tag from your spreadsheet.</li>
+<li><b>Attachments:</b> <b>Add files...</b> attaches files for everyone. For a different file per
+person, put the file name in an <b>Attachment</b> column of your sheet and keep those files in
+the attachments folder chosen in <b>Preferences &gt; Folders</b>. Files outside that folder are
+refused for safety.</li>
+<li><b>Live preview</b> shows the subject and body exactly as one chosen person will get them.</li>
+<li><b>Send test email to myself</b> sends that person's version to your own address with
+<i>[TEST]</i> in front of the subject.</li>
+</ul>
+
+<a name="spam"></a><a id="spam"></a>
+<h3>8.6 Keeping out of spam folders</h3>
+<ul>
+<li>Send only to people who know you and expect your email.</li>
+<li>Keep the pace slow (Preferences &gt; Email). Stay under your provider's hourly and daily
+limits. The <b>At most ... emails per hour</b> setting does this for you.</li>
+<li>Write a real subject. Avoid ALL CAPITALS, many exclamation marks, link shorteners and emails
+that are only a picture.</li>
+<li>Keep <b>Include a plain-text copy</b> and the <b>unsubscribe header</b> switched on.</li>
+<li>Send from your own provider's server (not "direct" delivery), so the mail carries your
+provider's security records.</li>
+</ul>
+
+<!-- ============================================================== -->
+<a name="send"></a><a id="send"></a>
+<h2>9. Sending (Dispatch)</h2>
+<div class="shot"><img src="img/dispatch.png" width="700" height="459"><br>
+<span class="cap">Dispatch tab during a run.</span></div>
+<ol>
+<li>Under <b>Send by</b>, choose <b>WhatsApp</b> or <b>Email</b>.</li>
+<li>Check the <b>pace</b>: a random delay is chosen between the two numbers before each message.
+Email also has an hourly maximum. <b>More pace options...</b> opens Preferences for longer breaks
+and timeouts. The estimated time is shown below.</li>
+<li>Click <b>Start</b>. CommMate checks everything first and lists anything that needs fixing.
+Then it shows a summary; click <b>Yes</b>.</li>
+<li>Keep CommMate open and the PC awake until the run finishes. Minimising is fine.</li>
+</ol>
+<p><b>Pause</b> stops after the current message and becomes <b>Resume</b>. <b>Stop</b> ends the
+run and marks everyone not yet reached as Skipped. CommMate pauses by itself if WhatsApp
+disconnects, the email server refuses the sign-in, or several technical errors happen in a row.
+Fix the cause and click <b>Resume</b>.</p>
+<table>
+<tr><th>Status</th><th>Meaning</th></tr>
+<tr><td>Pending</td><td>Waiting its turn.</td></tr>
+<tr><td>Sending</td><td>Being sent now.</td></tr>
+<tr><td>Sent</td><td>Accepted by WhatsApp or by your mail server.</td></tr>
+<tr><td>Failed</td><td>Not sent. The Detail column says why (number not on WhatsApp, address refused by the server...).</td></tr>
+<tr><td>Skipped</td><td>Invalid or duplicate, or the run was stopped.</td></tr>
+</table>
+<div class="note">"Sent" for email means your mail server accepted the message. Whether the other
+side puts it in the inbox or the spam folder is decided by the recipient's provider.</div>
+
+<!-- ============================================================== -->
+<a name="report"></a><a id="report"></a>
+<h2>10. Delivery reports</h2>
+<p>At the end of every run a CSV report is saved in the reports folder (switch this off or choose
+the folder and file name in <b>Preferences &gt; Folders</b>). <b>Export delivery report</b>
+(<kbd>Ctrl+S</kbd>) saves one wherever you like. It opens in Excel and lists time, channel,
+recipient, name, Var1, Var2, status, detail and the exact message or subject. To retry the failed
+ones, filter the report for <i>Failed</i>, save those rows and import them.</p>
+
+<!-- ============================================================== -->
+<a name="settings"></a><a id="settings"></a>
+<h2>11. Preferences</h2>
+<p>Open with the <b>Preferences</b> button, <b>File &gt; Preferences</b> or <kbd>Ctrl+,</kbd>.
+<b>Apply</b> saves without closing, <b>OK</b> saves and closes, <b>Restore Defaults</b> resets
+the page you are looking at.</p>
+<table>
+<tr><th>Page</th><th>What you can change</th></tr>
+<tr><td>Appearance</td><td>Theme (Windows, light, dark), accent colour, interface font and size,
+editor font and size, (i) icons on or off.</td></tr>
+<tr><td>Behaviour</td><td>Confirmation before sending, sound when finished, open on the last tab,
+thank-you screen at start, auto-lock after a number of idle minutes.</td></tr>
+<tr><td>Language &amp; region</td><td>Interface language, default country for phone numbers,
+phone number display, timestamp format for logs and reports.</td></tr>
+<tr><td>Folders</td><td>Reports, import and attachments folders; automatic report saving; report
+file name pattern; where your data is kept.</td></tr>
+<tr><td>WhatsApp</td><td>Delays, longer breaks, timeout, duplicate skipping, auto-pause, which
+browser, show the browser window.</td></tr>
+<tr><td>Compute device</td><td>Automatic, GPU or CPU for the WhatsApp browser. See below.</td></tr>
+<tr><td>Email</td><td>Delays, emails per hour, longer breaks, server timeout, plain-text copy,
+opt-out line and its text, unsubscribe header, copies to Sent, attachment size limit.</td></tr>
+<tr><td>Updates</td><td>Check at start-up, Check now.</td></tr>
+<tr><td>Security &amp; privacy</td><td>Change the master password, forget saved email sign-ins,
+log detail, open the logs folder.</td></tr>
+<tr><td>Advanced</td><td>Selector override folder for WhatsApp Web fixes, reset all preferences.</td></tr>
+</table>
+
+<a name="compute"></a><a id="compute"></a>
+<h3>11.1 Compute device (CPU and GPU)</h3>
+<p>CommMate does not use any AI models. The only heavy work is the built-in browser drawing
+WhatsApp Web. <b>Automatic</b> lets it use the graphics card (NVIDIA or other) when that works and
+the processor otherwise; the two share the work. <b>Prefer the graphics card</b> asks the browser
+to use the GPU even where it would normally be cautious. <b>CPU only</b> switches the graphics
+card off for the browser. If the graphics card fails or runs out of memory, CommMate restarts the
+browser on the CPU by itself and keeps your WhatsApp link. Email sending only uses the network.</p>
+
+<!-- ============================================================== -->
+<a name="security"></a><a id="security"></a>
+<h2>12. Lock, passwords and privacy</h2>
+<ul>
+<li><b>Lock</b> (top right, <kbd>Ctrl+L</kbd>) hides CommMate until the master password is
+typed. Auto-lock can do this after a set idle time; it never locks during a run.</li>
+<li><b>Change the master password</b> in Preferences &gt; Security &amp; privacy.</li>
+<li><b>Forgot the master password?</b> On the unlock screen click <b>Forgot password? Reset
+application...</b> and type RESET. This removes the master password, the WhatsApp link and the
+saved email sign-in, so nobody else can use them. Your lists and reports are kept.</li>
+<li>Your contacts, messages and accounts stay on your PC. The developer receives nothing.</li>
+<li>Logs never contain passwords.</li>
+</ul>
+
+<!-- ============================================================== -->
+<a name="updates"></a><a id="updates"></a>
+<h2>13. Updates</h2>
+<p><b>Tools &gt; Check for updates...</b> asks GitHub whether a newer CommMate has been
+published. If so, you can open the download page. Nothing is downloaded or installed by itself.
+Tick <b>Check for updates when CommMate starts</b> in Preferences &gt; Updates to be told
+automatically.</p>
+
+<!-- ============================================================== -->
+<a name="logout"></a><a id="logout"></a>
+<h2>14. Unlinking WhatsApp</h2>
+<p>On the Connection tab click <b>Unlink / Logout</b> and confirm. This logs out on this PC and
+deletes the saved session. Also check WhatsApp &gt; <b>Linked devices</b> on your phone and log
+the PC out there if it is still listed. Always unlink before giving the PC to someone else.</p>
+
+<!-- ============================================================== -->
+<a name="trouble"></a><a id="trouble"></a>
+<h2>15. Troubleshooting</h2>
+<h3>WhatsApp</h3>
+<table>
+<tr><th>Problem</th><th>What to do</th></tr>
+<tr><td>"Cannot reach web.whatsapp.com"</td><td>Check the internet connection. Office or campus
+firewalls may block WhatsApp Web; try another network.</td></tr>
+<tr><td>QR code never appears</td><td>Wait 30 seconds and click Pair again. Try Preferences &gt;
+WhatsApp &gt; Browser &gt; Microsoft Edge, or Compute device &gt; CPU only. Allow CommMate in your
+antivirus.</td></tr>
+<tr><td>"Number is not registered on WhatsApp"</td><td>The person has no WhatsApp on that number,
+or the country code is wrong.</td></tr>
+<tr><td>Many "Chat did not open in time"</td><td>Slow internet: raise the per-message timeout. If
+it continues, WhatsApp may have changed its website; install the next CommMate update, or see the
+selector fix below.</td></tr>
+</table>
+<h3>Email</h3>
+<table>
+<tr><th>Message</th><th>What to do</th></tr>
+<tr><td>"Sign-in was refused" / "closed the connection during sign-in"</td><td>Wrong user name or
+password. Gmail, Yahoo, AOL and iCloud need an <a href="#apppw">app password</a>. Outlook and
+Microsoft 365 need <a href="#microsoft">Sign in with Microsoft</a>.</td></tr>
+<tr><td>"Server ... was not found"</td><td>Check the server name and the internet connection.</td></tr>
+<tr><td>"did not answer in time" / "Could not connect"</td><td>The port may be blocked by your
+network. Try 465 with SSL/TLS or 587 with STARTTLS.</td></tr>
+<tr><td>"certificate could not be verified"</td><td>The server name does not match its security
+certificate. Use the exact name your provider gives (e.g. smtp.gmail.com).</td></tr>
+<tr><td>"does not offer STARTTLS"</td><td>Switch to SSL/TLS on port 465.</td></tr>
+<tr><td>"refused the message ... limit / quota"</td><td>You reached your provider's sending limit.
+CommMate pauses. Wait (often until the next day) and lower the hourly limit.</td></tr>
+<tr><td>"Address refused"</td><td>That address does not exist or the server rejects it. Only that
+person is marked Failed.</td></tr>
+<tr><td>"Microsoft sign-in has expired"</td><td>Open the email account window and click Sign in with
+Microsoft again.</td></tr>
+<tr><td>Emails arrive in spam</td><td>See <a href="#spam">Keeping out of spam folders</a>.</td></tr>
+</table>
+<h3>General</h3>
+<table>
+<tr><th>Problem</th><th>What to do</th></tr>
+<tr><td>"already running"</td><td>CommMate is open in another window or still closing. Wait a moment.</td></tr>
+<tr><td>An error message or crash</td><td>Send <code>logs\app.log</code> (Preferences &gt; Security
+&amp; privacy &gt; Open logs folder) to hamvu3ini@gmail.com.</td></tr>
+</table>
+<h3>If WhatsApp changes its website</h3>
+<p>Copy <code>selectors.example.json</code> into the folder opened by <b>Preferences &gt; Advanced
+&gt; Open selector override folder</b>, rename it <code>selectors.json</code> and enter the new
+selector for the step that fails. Turn on <i>Show the automation browser window</i> to see where
+it stops. Reconnect; no reinstall is needed.</p>
+
+<!-- ============================================================== -->
+<a name="keys"></a><a id="keys"></a>
+<h2>16. Keyboard shortcuts</h2>
+<table>
+<tr><th>Keys</th><th>Action</th></tr>
+<tr><td><kbd>F1</kbd></td><td>Open this guide at the current tab's chapter</td></tr>
+<tr><td><kbd>Ctrl+O</kbd></td><td>Import recipients</td></tr>
+<tr><td><kbd>Ctrl+S</kbd></td><td>Export delivery report</td></tr>
+<tr><td><kbd>Ctrl+,</kbd></td><td>Preferences</td></tr>
+<tr><td><kbd>Ctrl+L</kbd></td><td>Lock</td></tr>
+<tr><td><kbd>Ctrl+B</kbd> / <kbd>Ctrl+I</kbd> / <kbd>Ctrl+U</kbd></td><td>Bold, italic, underline in the email editor</td></tr>
+<tr><td><kbd>Windows</kbd> + <kbd>.</kbd></td><td>Windows emoji panel</td></tr>
+</table>
+
+<!-- ============================================================== -->
+<a name="faq"></a><a id="faq"></a>
+<h2>17. Questions</h2>
+<p><b>Does my phone have to stay on?</b> No. Linked devices keep working while the phone is off,
+but the phone must go online at least once every 14 days.</p>
+<p><b>Do the messages appear on my phone and in my mailbox?</b> Yes. WhatsApp messages appear in
+your chats. Emails appear in your Sent folder (see 8.4).</p>
+<p><b>Can I close the window while sending?</b> No, sending stops. Minimise it instead.</p>
+<p><b>How many can I send?</b> Few, and only to people who expect them. Providers limit volume and
+react to complaints quickly.</p>
+<p><b>Does the developer see my data?</b> No. Everything stays on your computer.</p>
+<p><b>Where is my data?</b> Windows: <code>%APPDATA%\VU3INI-CommMate</code> and <code>%LOCALAPPDATA%\VU3INI-CommMate</code>. Mac: <code>~/Library/Application Support/VU3INI-CommMate</code>. Portable Windows copy: the <code>data</code> folder next to the program.</p>
+
+<!-- ============================================================== -->
+<a name="terms"></a><a id="terms"></a>
+<h2>18. Terms of Use (summary)</h2>
+<ul>
+<li>Licensed for <b>personal, non-commercial use</b> on one computer.</li>
+<li><b>No</b> advertising, marketing, spam or bulk messaging, and no bought or scraped contact lists.</li>
+<li>You must have each recipient's <b>prior consent</b> and stop when asked.</li>
+<li>You alone are responsible for your use and for following the rules of WhatsApp, your email
+provider and the law, including India's IT Act 2000, DPDP Act 2023 and TRAI rules, and rules such
+as CAN-SPAM and GDPR for recipients abroad.</li>
+<li>Not affiliated with WhatsApp, Meta, Google or Microsoft. Your accounts may be restricted; use
+at your own risk.</li>
+<li>Provided "as is" without warranty; liability is limited; disputes go to the courts at Guwahati, Assam.</li>
+</ul>
+<p>The full binding text is shown at every start and under <b>Help &gt; Terms of Use</b>.</p>
+
+<a name="about"></a><a id="about"></a>
+<h2>19. About and contact</h2>
+<p><b>VU3INI CommMate</b> is developed by Sasanka Boruah (VU3INI), Guwahati, Assam, India.<br>
+Contact: <b>hamvu3ini@gmail.com</b><br>
+<b>Help &gt; About</b> shows the version and the full list of components and their creators.</p>
+<p class="sub" align="center"><br><a href="#top">Back to top</a></p>
+</body>
+</html>

@@ -1,0 +1,70 @@
+VU3INI COMMMATE
+END-USER LICENCE AGREEMENT, TERMS OF USE AND DISCLAIMER
+Terms version 2.1, effective 8 December 2026
+
+PLEASE READ THESE TERMS CAREFULLY. They form a legally binding agreement between you (the "User") and Sasanka Boruah (VU3INI) of Guwahati, Assam, India (the "Developer"), the author and owner of the VU3INI CommMate software, including its updates, documentation and help files (the "Software").
+
+BY CLICKING "I AGREE" OR "OK", OR BY INSTALLING, COPYING, OPENING OR OTHERWISE USING THE SOFTWARE, YOU CONFIRM THAT YOU HAVE READ AND UNDERSTOOD THESE TERMS AND THAT YOU AGREE TO BE BOUND BY ALL OF THEM. IF YOU DO NOT AGREE, CLICK "DECLINE", DO NOT USE THE SOFTWARE AND DELETE IT FROM YOUR DEVICE.
+
+1. ELIGIBILITY
+You confirm that you are at least 18 years old and legally competent to enter into a contract under the law that applies to you. If you use the Software for another person or an organisation, you confirm that you have authority to accept these terms for them, and these terms then bind both you and them.
+
+2. LICENCE FOR PERSONAL USE ONLY
+2.1 The Developer grants you a limited, personal, non-exclusive, non-transferable, non-sublicensable and revocable licence to install and use one copy of the Software on one computer, only for your own personal and non-commercial communication with people you know.
+2.2 The Software is not a marketing, advertising or bulk-messaging tool and you must not use it as one. In particular you must not use the Software:
+  (a) to send advertising, promotional, marketing or any other commercial messages or emails;
+  (b) to send unsolicited messages, spam or bulk messages or emails to anyone who has not given you prior, express consent to be contacted by you through that channel;
+  (c) to contact phone numbers or email addresses that were bought, rented, scraped, harvested, generated or otherwise obtained without the owner's consent;
+  (d) to send content that is unlawful, false, misleading, fraudulent, defamatory, obscene, threatening, harassing, hateful or discriminatory, or that infringes anyone's privacy or intellectual property;
+  (e) for phishing, scams, impersonation, spoofing of sender identity, distribution of malware or any other illegal or harmful purpose;
+  (f) to resell, rent, lend or share the Software, or to provide messaging or email sending to others as a service.
+2.3 The Software is licensed, not sold. All rights not expressly granted to you are reserved by the Developer.
+
+3. YOU ALONE ARE RESPONSIBLE FOR HOW YOU USE THE SOFTWARE
+3.1 You alone decide whom you contact, what you send and when you send it. You are solely and fully responsible for every message, email, file and attachment sent through the Software and for all of its consequences.
+3.2 Before sending anything you must hold each recipient's prior, express and verifiable consent to be contacted by you on that channel, and you must stop contacting anyone who asks you to stop.
+3.3 You are solely responsible for complying with:
+  (a) the WhatsApp Terms of Service and all policies of WhatsApp LLC and Meta Platforms, Inc., as amended from time to time;
+  (b) the terms, acceptable-use policies and sending limits of your email provider (for example Google, Microsoft, Yahoo or Zoho) or of any mail server you configure in the Software;
+  (c) all laws and regulations that apply to you or to your recipients, including where applicable the Information Technology Act, 2000 and its rules, the Digital Personal Data Protection Act, 2023, the Telecom Commercial Communications Customer Preference Regulations, 2018 (TRAI), the Indian Penal Code or Bharatiya Nyaya Sanhita, 2023, and laws on unsolicited communication and data protection in other countries such as the CAN-SPAM Act (United States) and the General Data Protection Regulation (European Union).
+3.4 The names, phone numbers, email addresses and other personal data of your contacts are loaded and processed by you, on your computer, for your own purposes. You are the person responsible for that data under data-protection law (the "data fiduciary" or "controller"). You must have a lawful basis to use it and you must keep it secure.
+3.5 You are responsible for the mail-server settings, user names, passwords, app passwords and sign-ins that you enter, for keeping them confidential, and for all use made of your accounts through the Software.
+
+4. NO AFFILIATION AND RISK TO YOUR ACCOUNTS
+4.1 The Software is an independent product. It is not developed, endorsed, sponsored, approved or supported by WhatsApp LLC, Meta Platforms, Inc., Google LLC, Microsoft Corporation or any other provider whose service it works with. All product names and trademarks belong to their owners and are used only to describe compatibility.
+4.2 WhatsApp sending works by automating the WhatsApp Web page in a browser on your computer. WhatsApp's terms may not permit unofficial or automated access. Email providers may limit, block or suspend accounts that send many emails or that receive complaints. WhatsApp or any provider may change its service at any time so that the Software stops working, and may restrict, suspend or permanently close your account or number. YOU USE THE SOFTWARE WITH YOUR ACCOUNTS ENTIRELY AT YOUR OWN RISK. The Developer is not responsible for any restriction, suspension or loss of any account, number, chat, mailbox, contact or data, or for messages that are delayed, filtered as spam or not delivered.
+
+5. PRIVACY
+The Software runs on your computer. The Developer does not receive, collect or store your WhatsApp session, your email account details, your contacts, your recipient lists or the content of your messages. Your session, settings, account details and reports stay on your computer. Saved passwords are kept in your operating system's protected storage (Windows data protection or the macOS Keychain) for your user account. The Software connects to the internet only to reach WhatsApp Web, the mail servers you configure, optional online look-ups of mail-server settings, Microsoft sign-in if you choose it, and update checks if you turn them on. You are responsible for the security of your computer, your master password and your accounts.
+
+6. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. TO THE FULLEST EXTENT PERMITTED BY LAW, THE DEVELOPER DISCLAIMS ALL WARRANTIES, CONDITIONS AND REPRESENTATIONS, EXPRESS OR IMPLIED, INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, AVAILABILITY OR UNINTERRUPTED OR ERROR-FREE OPERATION. The Developer does not warrant that any message or email will be delivered, delivered on time, delivered to the intended person or placed in the recipient's inbox, or that the Software will remain compatible with any third-party service.
+
+7. LIMITATION OF LIABILITY
+7.1 TO THE FULLEST EXTENT PERMITTED BY LAW, THE DEVELOPER SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFIT, REVENUE, BUSINESS, GOODWILL, DATA, ACCOUNTS OR PHONE NUMBERS, OR FOR ANY FINE, PENALTY, CLAIM, COMPLAINT OR PROCEEDING AGAINST YOU, ARISING OUT OF OR RELATING TO THE SOFTWARE OR ITS USE OR MISUSE, EVEN IF THE DEVELOPER WAS ADVISED OF THE POSSIBILITY OF SUCH LOSS.
+7.2 THE DEVELOPER'S TOTAL LIABILITY UNDER OR IN CONNECTION WITH THESE TERMS SHALL NOT EXCEED THE AMOUNT YOU ACTUALLY PAID FOR THE SOFTWARE IN THE TWELVE (12) MONTHS BEFORE THE CLAIM AROSE, OR INR 1,000 IF YOU PAID NOTHING.
+7.3 Nothing in these terms excludes or limits any liability that cannot be excluded or limited under applicable law.
+
+8. INDEMNITY
+You agree to defend, indemnify and hold harmless the Developer against all claims, demands, complaints, proceedings, losses, damages, fines, penalties, liabilities, costs and expenses (including reasonable legal fees) brought or imposed by any person, authority, service provider, WhatsApp LLC or Meta Platforms, Inc., arising out of or relating to: (a) your use or misuse of the Software; (b) any message, email or content sent through it; (c) your breach of these terms; or (d) your breach of any law or of any third party's rights, including the rights of any recipient.
+
+9. RESTRICTIONS
+Except where the law expressly allows it, you must not copy the Software (other than one backup for yourself), modify, adapt, translate, reverse engineer, decompile or disassemble it, remove or bypass any licence notice or protection in it, create derivative works of it or redistribute it. You must not remove or change the copyright notices or the "Developed by Sasanka Boruah" credits. The third-party components bundled with the Software remain under their own licences, which are listed in the Software.
+
+10. TERMINATION
+This licence ends automatically, without notice, if you breach any of these terms. The Developer may also end it at any time. When it ends you must stop using the Software and delete all copies. Sections 3 to 8 and 10 to 12 survive termination.
+
+11. CHANGES TO THESE TERMS
+The Developer may update these terms. Updated terms apply from the moment you accept them, and the Software will ask you to accept them. If you do not accept updated terms you must stop using the Software.
+
+12. GENERAL
+12.1 These terms are governed by the laws of India. Subject to any consumer-protection rights you have that cannot be waived, the courts at Guwahati, Assam, India have exclusive jurisdiction over any dispute arising out of or relating to these terms or the Software.
+12.2 If any provision is held invalid or unenforceable, it shall be enforced to the maximum extent permissible and the remaining provisions shall stay in full force.
+12.3 A failure or delay by the Developer in enforcing a right is not a waiver of that right. You may not assign these terms; the Developer may.
+12.4 These terms are the entire agreement between you and the Developer about the Software and replace any earlier understanding.
+12.5 Each time you accept these terms, the date, time, terms version and Software version are recorded on your computer as evidence of your agreement.
+
+13. CONTACT
+Sasanka Boruah (VU3INI), Guwahati, Assam, India. Email: hamvu3ini@gmail.com
+
+BY CLICKING "I AGREE" OR "OK" YOU CONFIRM THAT YOU HAVE READ AND ACCEPT THESE TERMS, THAT YOU WILL USE THE SOFTWARE FOR PERSONAL USE ONLY, AND THAT YOU ALONE ARE RESPONSIBLE FOR HOW YOU USE IT, INCLUDING OBTAINING EVERY RECIPIENT'S CONSENT AND COMPLYING WITH THE TERMS OF WHATSAPP, YOUR EMAIL PROVIDER AND ALL APPLICABLE LAWS.

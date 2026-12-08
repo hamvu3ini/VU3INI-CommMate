@@ -1,0 +1,38 @@
+<!doctype html><html><body>
+<div id="app"></div>
+<script>
+// TEST FIXTURE ONLY (never shipped). Minimal stand-in for WhatsApp Web used by the automated tests.
+const app = document.getElementById('app');
+const params = new URLSearchParams(location.search);
+const phone = params.get('phone');
+function chatList(){ app.innerHTML = '<header><span data-icon="menu" id="menu">m</span></header><div id="pane-side">chats</div><div id="menuPop"></div><div id="main"></div>';  // vu3ini-test: ignore - fixed test markup, no outside data
+  document.getElementById('menu').onclick=()=>{document.getElementById('menuPop').innerHTML='<div aria-label="Log out" role="button" id="lo">Log out</div>';  // vu3ini-test: ignore - fixed test markup, no outside data
+    document.getElementById('lo').onclick=()=>{document.body.insertAdjacentHTML('beforeend','<div role="dialog"><button id="c">Log out</button></div>');  // vu3ini-test: ignore - fixed test markup, no outside data
+      document.getElementById('c').onclick=()=>{localStorage.clear(); location.href='/';};};};}
+function addOut(txt){ const m=document.createElement('div'); m.className='message-out'; m.innerHTML='<span class="t"></span><span data-icon="msg-time"></span>';  // vu3ini-test: ignore - fixed test markup, no outside data
+  m.querySelector('.t').textContent=txt; document.getElementById('msgs').appendChild(m);
+  setTimeout(()=>{ m.querySelector('[data-icon]').setAttribute('data-icon','msg-check'); fetch('/__log?m='+encodeURIComponent(txt));}, 300); }
+if(!localStorage.getItem('paired')){
+  app.innerHTML='<div data-ref="2@abcdefghijklmnopqrstuvwxyz0123456789"><canvas aria-label="Scan this QR code to link a device!" width="264" height="264"></canvas></div>';  // vu3ini-test: ignore - fixed test markup, no outside data
+  const c=app.querySelector('canvas').getContext('2d'); c.fillStyle='#000'; for(let i=0;i<20;i++)for(let j=0;j<20;j++) if((i*j+i)%3==0) c.fillRect(i*13,j*13,12,12);
+  setTimeout(()=>{ localStorage.setItem('paired','1'); localStorage.setItem('last-wid-md','"919812345678:7@c.us"'); chatList(); }, 2500);
+} else if(phone){
+  setTimeout(()=>{
+   if(phone.endsWith('0000')){ app.innerHTML='<div data-animate-modal-popup="true">Phone number shared via url is invalid.<button>OK</button></div>'; return; }  // vu3ini-test: ignore - fixed test markup, no outside data
+   chatList();
+   const main=document.getElementById('main');
+   main.innerHTML='<div id="msgs"><div class="message-out">old<span data-icon="msg-dblcheck"></span></div></div><footer><button title="Attach" id="att">+</button><div contenteditable="true" data-tab="10" id="box"></div><button aria-label="Send" id="send">&gt;</button></footer><div id="menuA"></div>';  // vu3ini-test: ignore - fixed test markup, no outside data
+   const box=document.getElementById('box'); box.innerText = params.get('text')||'';
+   const doSend=()=>{ if(box.innerText.trim()){ addOut(box.innerText); box.innerText=''; } };
+   document.getElementById('send').onclick=doSend;
+   box.addEventListener('keydown',e=>{ if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();doSend();} });
+   document.getElementById('att').onclick=()=>{ document.getElementById('menuA').innerHTML='<input type="file" accept="image/*,video/mp4,video/3gpp" id="mi" style="display:none"><input type="file" accept="*" id="di" style="display:none">';  // vu3ini-test: ignore - fixed test markup, no outside data
+     for(const id of ['mi','di']) document.getElementById(id).onchange=(e)=>{ const f=e.target.files[0];
+       const prev=document.createElement('div'); prev.id='prev'; prev.append(document.createTextNode(f.name));
+       const cap=document.createElement('div'); cap.contentEditable='true'; cap.setAttribute('aria-placeholder','Add a caption'); cap.id='cap';
+       const ms=document.createElement('div'); ms.setAttribute('aria-label','Send'); ms.setAttribute('role','button'); ms.id='ms'; ms.textContent='send';
+       prev.append(cap, ms); document.body.append(prev);
+       document.getElementById('ms').onclick=()=>{ const cap=document.getElementById('cap').innerText; document.getElementById('prev').remove(); addOut('['+id+':'+f.name+'] '+cap); }; }; };
+  }, 400);
+} else { setTimeout(chatList, 300); }
+</script></body></html>

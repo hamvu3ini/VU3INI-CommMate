@@ -1,0 +1,65 @@
+"""credits.py - Creators of every library, tool and repository bundled with CommMate.
+
+Shown on the start-up thank-you screen and in Help > About. Keep this list in
+step with requirements.txt and the build kit.
+"""
+
+CREDITS = [
+    # (component, creators, what it does in CommMate, licence)
+    ("Python 3.12", "Guido van Rossum and the Python Software Foundation",
+     "The language the app is written in", "PSF License"),
+    ("python-build-standalone", "Gregory Szorc and Astral",
+     "Portable Python used by the offline build kit", "MPL 2.0 / BSD"),
+    ("Qt 6", "The Qt Company and the Qt Project contributors",
+     "Windows user interface toolkit", "LGPL v3"),
+    ("PySide6 and Shiboken6", "The Qt Company (Qt for Python team)",
+     "Python bindings for Qt", "LGPL v3"),
+    ("Playwright", "Microsoft and the Playwright contributors",
+     "Drives the browser for WhatsApp Web", "Apache 2.0"),
+    ("Chromium", "The Chromium Authors (Google and contributors)",
+     "The browser engine that runs WhatsApp Web", "BSD-3-Clause"),
+    ("ungoogled-chromium", "Eloston and the ungoogled-software contributors",
+     "Privacy-focused Chromium build bundled with the app", "BSD-3-Clause"),
+    ("Node.js", "OpenJS Foundation and Node.js contributors",
+     "Runtime inside the Playwright driver", "MIT"),
+    ("argon2-cffi", "Hynek Schlawack",
+     "Master-password hashing", "MIT"),
+    ("Argon2 algorithm", "Alex Biryukov, Daniel Dinu and Dmitry Khovratovich",
+     "Password-hashing design used for the master password", "CC0"),
+    ("cffi", "Armin Rigo and Maciej Fijalkowski",
+     "C interface used by argon2-cffi", "MIT"),
+    ("pycparser", "Eli Bendersky", "C parser used by cffi", "BSD-3-Clause"),
+    ("phonenumbers", "David Drysdale (port of Google's libphonenumber)",
+     "Phone number checking and formatting", "Apache 2.0"),
+    ("libphonenumber", "Google and contributors",
+     "Phone number metadata", "Apache 2.0"),
+    ("openpyxl", "Eric Gazoni and Charlie Clark",
+     "Reading Excel recipient lists", "MIT"),
+    ("et_xmlfile", "Charlie Clark and Elias Rabel", "XML writing for openpyxl", "MIT"),
+    ("python-qrcode", "Lincoln Loop", "QR code fallback rendering", "BSD"),
+    ("Pillow", "Jeffrey A. Clark and contributors (PIL by Fredrik Lundh)",
+     "Image handling", "MIT-CMU"),
+    ("dnspython", "Bob Halley and contributors",
+     "Mail-server (MX) look-ups for automatic setup", "ISC"),
+    ("Mozilla ISP database", "Mozilla Thunderbird contributors",
+     "Online mail-server settings for automatic setup", "MPL 2.0"),
+    ("greenlet", "Armin Rigo, Christian Tismer and the greenlet maintainers",
+     "Used by Playwright's synchronous API", "MIT"),
+    ("PyInstaller", "The PyInstaller Development Team",
+     "Packages the app as a Windows program", "GPL 2.0 with bootloader exception"),
+    ("pefile", "Ero Carrera", "Windows executable handling for PyInstaller", "MIT"),
+    ("altgraph", "Ronald Oussoren", "Dependency graph for PyInstaller", "MIT"),
+    ("pywin32-ctypes", "Enthought", "Windows API access for PyInstaller", "BSD-3-Clause"),
+    ("colorama", "Jonathan Hartley", "Console colours", "BSD-3-Clause"),
+    ("packaging", "Donald Stufft and the PyPA", "Version handling", "Apache 2.0 / BSD"),
+    ("typing_extensions", "Guido van Rossum, Jukka Lehtosalo and the typing team",
+     "Type hints support", "PSF License"),
+    ("setuptools", "The Python Packaging Authority", "Packaging tools", "MIT"),
+    ("keyring", "Jason R. Coombs and contributors",
+     "macOS Keychain storage for saved passwords", "MIT"),
+    ("Inno Setup", "Jordan Russell and Martijn Laan",
+     "The Windows setup wizard and uninstaller", "Inno Setup License"),
+]
+
+NO_MODELS_NOTE = ("CommMate does not use any AI or machine-learning models. All sending is "
+                  "done by the components above.")

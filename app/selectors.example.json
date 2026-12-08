@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy to %APPDATA%\\WAMultiSender\\selectors.json and keep only the roles you need to override. Each role is a list of CSS selectors tried in order. Full list of roles: see wa_selectors.py.",
+  "compose_box": [
+    "footer div[contenteditable='true'][data-tab]",
+    "footer div[contenteditable='true']"
+  ],
+  "attach_button": [
+    "footer button[title='Attach']",
+    "footer span[data-icon='plus-rounded']"
+  ]
+}
